@@ -71,7 +71,7 @@ No constituye una plataforma oficial del Instituto Nacional de Estadística y Ge
 
 ## Licencia
 
-El código del proyecto se distribuye bajo la **GNU General Public License v3.0 (GPL-3.0)**. Consulta el archivo `LICENSE` con el texto completo de la licencia para conocer los términos y condiciones aplicables.
+El código del proyecto se distribuye bajo la **GNU General Public License v3.0 (GPL-3.0)**. Consulta el archivo [LICENSE](LICENSE) con el texto completo de la licencia para conocer los términos y condiciones aplicables.
 
 Los recursos de terceros, en su caso (logotipos, datos y demás materiales) no quedan automáticamente cubiertos por esta licencia.
 
